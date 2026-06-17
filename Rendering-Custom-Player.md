@@ -32,6 +32,8 @@ Once the player appears in the menu:
 - ❌ Click the **red X** to stop rendering the player.
 
 <img width="419" height="83" alt="Player Search Controls" src="https://github.com/user-attachments/assets/9cd4815a-cad1-4ddd-a845-79824d6b5d3b" />
+<img width="211" height="265" alt="image" src="https://github.com/user-attachments/assets/3e8d821b-c6a9-4a9e-b8c1-4ef3a328d6b5" />
+<img width="278" height="394" alt="image" src="https://github.com/user-attachments/assets/829c01c7-f61c-4be6-b478-4c8badcdc32c" />
 
 ---
 
