@@ -1,4 +1,4 @@
-# Creating Call Item Mode
+# Creating a Call Item Mode
 
 > **Requirements**
 >
@@ -19,25 +19,9 @@ If the player you want to call is online but does not appear in the list, click 
 
 ## 2. Select Players to Invite
 
-For each player you want to invite, toggle the switch on the right side of their name until it turns **green**.
+To call a player just press the **green**call button.
 
-<img width="123" height="186" alt="Select Players" src="https://github.com/user-attachments/assets/2abdfa85-8ec8-491f-92c8-ef85b224b551" />
-
----
-
-## 3. Make the Call Public (Optional)
-
-If you want other players to be able to join the call, click the **lock icon** in the top-right corner to make the call public.
-
-<img width="200" height="87" alt="Public Call Toggle" src="https://github.com/user-attachments/assets/c1eaa77e-1a7e-4274-8a02-ca8cbd483774" />
-
----
-
-## 4. Start the Call
-
-Once you've selected your participants, click **Join Call** to create and start the call.
-
-<img width="209" height="148" alt="Join Call Button" src="https://github.com/user-attachments/assets/78101215-6bbc-476f-9cb2-78196b4fa72b" />
+<img width="536" height="99" alt="image" src="https://github.com/user-attachments/assets/00886829-f917-4933-b07b-a2ab84570a33" />
 
 ---
 
